@@ -1,3 +1,8 @@
+# example:
+# networking.share = {
+#   from = "wlo1";
+#   to = "enp1s0";
+# };
 {
   config,
   pkgs,

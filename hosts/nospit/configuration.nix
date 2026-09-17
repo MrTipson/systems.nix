@@ -11,8 +11,6 @@
     pipewire
     plasma-bigscreen
     sops
-    # custom options
-    share-network
     tailscale
   ];
 
@@ -30,11 +28,6 @@
       80
       443
     ];
-    # custom option
-    share = {
-      from = "wlo1";
-      to = "enp1s0";
-    };
   };
   hardware.graphics = {
     enable = true;
