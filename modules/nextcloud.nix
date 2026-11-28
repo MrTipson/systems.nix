@@ -6,19 +6,10 @@
 }: let 
   advertise = import ./_avahi.nix pkgs;
 in {
-  sops.secrets.default-admin-pass = {
-    mode = "0440";
-    sopsFile = ../secrets/nextcloud.yaml;
-    owner = "nextcloud";
-    group = "nextcloud";
-    key = "default-admin-pass";
-  };
-
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud32;
+    package = pkgs.nextcloud35;
     hostName = "localhost";
-    config.adminpassFile = config.sops.secrets.default-admin-pass.path;
     config.dbtype = "sqlite";
     settings = {
       trusted_domains = [ "nextcloud.local" ];

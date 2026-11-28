@@ -3,6 +3,7 @@
   avahi = import ./avahi.nix;
   banked-rank-it = import ./banked-rank-it.nix;
   caddy = import ./caddy.nix;
+  custom = import ./custom.nix;
   display-fix = import ./display-fix.nix;
   docker = import ./docker.nix;
   gaming = import ./gaming.nix;

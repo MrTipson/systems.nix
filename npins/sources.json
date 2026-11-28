@@ -24,10 +24,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v1.20.23",
-      "revision": "ad9994bef37b4dc513647932b0f99e8659ea5fbb",
-      "url": "https://api.github.com/repos/9001/copyparty/tarball/refs/tags/v1.20.23",
-      "hash": "sha256-WAEvtxvVStLWif2tFmIFVkeWGCn0iI7fyVLbGlxz/2o="
+      "version": "v1.20.28",
+      "revision": "e211aa26e536476f1423dc22b871780e18fd423a",
+      "url": "https://api.github.com/repos/9001/copyparty/tarball/refs/tags/v1.20.28",
+      "hash": "sha256-2qYWizNHraE0wVpNnEphMN88hGogyjt3ZJ/ht3+ONE8="
     },
     "dummy-session": {
       "type": "Git",
@@ -42,20 +42,6 @@
       "url": "https://github.com/mrtipson/dummy-session/archive/a3c7f2ad7247f6db1eece0051136c39673d98042.tar.gz",
       "hash": "sha256-vCH4i6wj6Rc/r7enamWy81k/iK71Mr1oayBX4yN3pcc="
     },
-    "iTM-dots": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "itzTheMeow",
-        "repo": "dotfiles"
-      },
-      "branch": "master",
-      "submodules": false,
-      "revision": "918e34bae4141e37db2a87a998f12229ce042a51",
-      "url": "https://github.com/itzTheMeow/dotfiles/archive/918e34bae4141e37db2a87a998f12229ce042a51.tar.gz",
-      "hash": "sha256-YfFl1cdgLN5o88+UHGA7l5bb9+KYKv50+rEu80J4+FM=",
-      "frozen": true
-    },
     "impermanence": {
       "type": "Git",
       "repository": {
@@ -65,9 +51,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "7b1d382faf603b6d264f58627330f9faa5cba149",
-      "url": "https://github.com/nix-community/impermanence/archive/7b1d382faf603b6d264f58627330f9faa5cba149.tar.gz",
-      "hash": "sha256-03+JxvzmfwRu+5JafM0DLbxgHttOQZkUtDWBmeUkN8Y="
+      "revision": "fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2",
+      "url": "https://github.com/nix-community/impermanence/archive/fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2.tar.gz",
+      "hash": "sha256-s0TeXWG5Ci75Y/Hzon0Z7NrN/fG773Rc54/z6oPFszQ="
     },
     "jellarr": {
       "type": "Git",
@@ -78,9 +64,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "429d1df5f3ff3e154a1b15fbb6cae1008db329b6",
-      "url": "https://github.com/venkyr77/jellarr/archive/429d1df5f3ff3e154a1b15fbb6cae1008db329b6.tar.gz",
-      "hash": "sha256-J70m2E80NekhwOHHKZqu9tMquE9ZCw3LGeq0pB+kYdg="
+      "revision": "de530bc0117eb4018598a67245e748623a6ce6dc",
+      "url": "https://github.com/venkyr77/jellarr/archive/de530bc0117eb4018598a67245e748623a6ce6dc.tar.gz",
+      "hash": "sha256-hSwb4Jg0JGkrQeEck7spTPBtvIfiIPMkIgBPO0dgqJs="
     },
     "multiseat-nix": {
       "type": "Git",
@@ -99,8 +85,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1015397.173d0ad7a974/nixexprs.tar.xz",
-      "hash": "sha256-hCafbexZ0iZ/7QYkKWxCxviTU+c0PDhkieiUVVPCHtY="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1126808.619c39f6eac5/nixexprs.tar.xz",
+      "hash": "sha256-3Xq+XlDu5l+UJ0cc+Jigs84+tz7Qu92NgXVHgJwC52M="
     },
     "sops-nix": {
       "type": "Git",
@@ -111,9 +97,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "9ed65852b6257fbeae4355bc24ecfea307ca759a",
-      "url": "https://github.com/Mic92/sops-nix/archive/9ed65852b6257fbeae4355bc24ecfea307ca759a.tar.gz",
-      "hash": "sha256-Gq8KNx5A7hBB3uGJaj6eQfLDIz5YdLu92gqBcvHvoUo="
+      "revision": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+      "url": "https://github.com/Mic92/sops-nix/archive/d5abe5e53200ad48254e8e6bd95e6cef94e66577.tar.gz",
+      "hash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY="
     }
   },
   "version": 8

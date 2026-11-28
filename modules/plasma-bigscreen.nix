@@ -1,8 +1,4 @@
-# stolen from https://github.com/itzTheMeow/dotfiles/blob/master/pkgs/plasma-bigscreen.nix (feeling thankful)
-{ sources, pkgs, ... }:
-let
-  plasma-bigscreen = pkgs.callPackage "${sources.iTM-dots}/pkgs/plasma-bigscreen.nix" {};
-in
+{ pkgs, ... }:
 {
   programs.kdeconnect.enable = true;
   services = {
@@ -14,9 +10,9 @@ in
         user = "tipson";
       };
       defaultSession = "plasma-bigscreen-wayland";
-      sessionPackages = [ plasma-bigscreen ];
+      sessionPackages = [ pkgs.kdePackages.plasma-bigscreen ];
     };
   };
-  xdg.portal.configPackages = [ plasma-bigscreen ];
-  environment.systemPackages = [ plasma-bigscreen ];
+  xdg.portal.configPackages = [ pkgs.kdePackages.plasma-bigscreen ];
+  environment.systemPackages = [ pkgs.kdePackages.plasma-bigscreen ];
 }

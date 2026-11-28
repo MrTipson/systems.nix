@@ -1,6 +1,6 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 {
-  imports = with import ../../modules; [ npins ];
+  imports = with import ../../modules; [ npins custom ];
   nix.settings.experimental-features = [
     "nix-command"
   ];
@@ -38,4 +38,5 @@
     wget
     gnumake
   ];
+
 }

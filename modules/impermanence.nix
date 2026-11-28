@@ -9,34 +9,11 @@
 }:
 let
   cfg = config.custom.persist;
-  assertNoHomeDirs =
-    paths:
-    assert lib.assertMsg (!lib.any (lib.hasPrefix "/home") paths) "/home used in a root persist!";
-    paths;
-  mkPersistOption =
-    description:
-    lib.mkOption {
-      inherit description;
-      type = lib.types.listOf lib.types.str;
-      default = [ ];
-      apply = paths: assertNoHomeDirs (lib.unique paths);
-    };
   normalUsers = lib.filterAttrs (_: lib.getAttr "isNormalUser") config.custom.users;
   persistUserDirs = directories: builtins.mapAttrs (user: _: { inherit directories; }) normalUsers;
 in
 {
   imports = [ "${sources.impermanence}/nixos.nix" ];
-
-  options.custom = {
-    persist = {
-      directories = mkPersistOption "Directories to persist in root filesystem";
-      files = mkPersistOption "Files to persist in root filesystem";
-      cache = {
-        directories = mkPersistOption "Directories to persist, but not to snapshot";
-        files = mkPersistOption "Files to persist, but not to snapshot";
-      };
-    };
-  };
 
   config = {
     boot.tmp.cleanOnBoot = true; # clear /tmp on boot, since it's a zfs dataset
