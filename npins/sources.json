@@ -24,10 +24,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v1.20.28",
-      "revision": "e211aa26e536476f1423dc22b871780e18fd423a",
-      "url": "https://api.github.com/repos/9001/copyparty/tarball/refs/tags/v1.20.28",
-      "hash": "sha256-2qYWizNHraE0wVpNnEphMN88hGogyjt3ZJ/ht3+ONE8="
+      "version": "v1.20.29",
+      "revision": "eac435cbaebd16624a1ba472ddb5e62fe5e1b38a",
+      "url": "https://api.github.com/repos/9001/copyparty/tarball/refs/tags/v1.20.29",
+      "hash": "sha256-6DeJ7dc+kq9wUP5J++NsNIzJtMEtStAiFuRwvq/EaHo="
     },
     "dummy-session": {
       "type": "Git",
@@ -83,10 +83,10 @@
     },
     "nixpkgs": {
       "type": "Channel",
-      "name": "nixpkgs-unstable",
+      "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1126808.619c39f6eac5/nixexprs.tar.xz",
-      "hash": "sha256-3Xq+XlDu5l+UJ0cc+Jigs84+tz7Qu92NgXVHgJwC52M="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.xz",
+      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
     },
     "sops-nix": {
       "type": "Git",
@@ -97,9 +97,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
-      "url": "https://github.com/Mic92/sops-nix/archive/d5abe5e53200ad48254e8e6bd95e6cef94e66577.tar.gz",
-      "hash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY="
+      "revision": "c60841d57ffe90c58b845298e873b63cca15afdd",
+      "url": "https://github.com/Mic92/sops-nix/archive/c60841d57ffe90c58b845298e873b63cca15afdd.tar.gz",
+      "hash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc="
     }
   },
   "version": 8

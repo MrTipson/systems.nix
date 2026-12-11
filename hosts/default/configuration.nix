@@ -20,7 +20,7 @@
   programs.fish.enable = true;
   programs.nix-ld.enable = true; # Allows vscode remote ssh to work
 
-  # services.resolved.enable = true;
+  services.resolved.enable = true;
   services.openssh.enable = true;
 
   nix = {
