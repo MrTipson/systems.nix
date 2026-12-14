@@ -23,7 +23,6 @@
   registry = import ./registry.nix;
   sailing = import ./sailing.nix;
   share-network = import ./share-network.nix;
-  samba = import ./samba.nix;
   sops = import ./sops.nix;
   tailscale = import ./tailscale.nix;
   zaklad = import ./zaklad.nix;

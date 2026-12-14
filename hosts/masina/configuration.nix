@@ -9,7 +9,6 @@
     multiseat
     nogreet
     pipewire
-    samba
     sops
     tailscale
   ];
@@ -39,7 +38,6 @@
     tipson = {
       isNormalUser = true;
       extraGroups = [
-        "samba"
         "wheel"
         "docker"
         "pipewire"
